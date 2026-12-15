@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0027-remove-element) |
 | [0217-contains-duplicate](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0283-move-zeroes) |
@@ -51,12 +52,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0349-intersection-of-two-arrays) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/2333-minimum-sum-of-squared-difference) |
