@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0349-intersection-of-two-arrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0013-roman-to-integer) |
 | [0412-fizz-buzz](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0509-fibonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0013-roman-to-integer) |
 | [0412-fizz-buzz](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0856-score-of-parentheses) |
