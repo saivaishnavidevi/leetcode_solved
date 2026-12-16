@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0021-merge-two-sorted-lists) |
 | [0509-fibonacci-number](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -199,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
