@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0027-remove-element) |
 | [0217-contains-duplicate](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0217-contains-duplicate) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0020-valid-parentheses) |
 | [0412-fizz-buzz](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0678-valid-parenthesis-string) |
@@ -204,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0021-merge-two-sorted-lists) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
