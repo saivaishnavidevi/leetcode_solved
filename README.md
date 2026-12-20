@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0610-triangle-judgement](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/0627-swap-sex-of-employees) |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/saivaishnavidevi/leetcode_solved/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 ## Array
 |  |
 | ------- |
